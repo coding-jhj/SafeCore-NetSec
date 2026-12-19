@@ -1,91 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 590" width="920" height="590" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
-  <rect x="0" y="0" width="920" height="590" rx="14" fill="#F7FAFD" stroke="#D5E0EC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<style>.n{font-size:13px;font-weight:700;fill:#e8f0f7}.s{font-size:11px;fill:#9db4c9}.z{font-size:12px;font-weight:700;letter-spacing:1px}.t{font-size:11px;font-weight:700}.l{font-size:11px;fill:#9db4c9}</style>
+<rect width="1000" height="640" fill="#0d1b2a"/>
+<text x="24" y="32" font-size="16" font-weight="700" fill="#e8f0f7">SafeCore-NetSec 신뢰 구역과 통제 지점</text>
+<text x="24" y="50" class="l">구역 사이 경계마다 적용한 통제를 청록색 표시로 나타냈습니다</text>
+<rect x="24" y="68" width="952" height="104" rx="8" fill="#2a1f14" stroke="#e0a458" stroke-dasharray="6 4"/><text x="40" y="90" class="z" fill="#e0a458">INTERNET (비신뢰)</text>
+<rect x="400" y="100" width="160" height="52" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="480.0" y="119" text-anchor="middle" class="n">ISP-R1</text><text x="480.0" y="135" text-anchor="middle" class="s">203.0.113.0/28, .16/30, .20/30</text>
+<rect x="110" y="100" width="150" height="52" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="185.0" y="119" text-anchor="middle" class="n">Customer-PC</text><text x="185.0" y="135" text-anchor="middle" class="s">198.51.100.10</text>
 
-  <!-- 인터넷 -->
-  <rect x="330" y="22" width="200" height="48" rx="24" fill="#0B2A4A"/>
-  <text x="430" y="52" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">인터넷 (ISP-R1)</text>
-  <line x1="430" y1="70" x2="430" y2="150" stroke="#0B2A4A" stroke-width="3"/>
-  <text x="442" y="100" font-size="11" fill="#0B2A4A">PAT, 포털 80/443만 공개</text>
+<line x1="260" y1="126" x2="400" y2="126" stroke="#e0a458"/>
+<rect x="24" y="214" width="470" height="270" rx="8" fill="#12263a" stroke="#2f4b66"/><text x="40" y="236" class="z" fill="#7fb2e5">본사 (HQ)</text>
+<rect x="40" y="252" width="170" height="52" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="125.0" y="271" text-anchor="middle" class="n">SC-HQ-R1</text><text x="125.0" y="287" text-anchor="middle" class="s">Loopback0 192.168.255.1</text>
+<rect x="40" y="336" width="170" height="52" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="125.0" y="355" text-anchor="middle" class="n">SC-HQ-DSW1</text><text x="125.0" y="371" text-anchor="middle" class="s">HSRP, DHCP 스누핑</text>
+<line x1="125" y1="304" x2="125" y2="336" stroke="#5f84a8" stroke-width="2"/>
+<rect x="40" y="408" width="108" height="30" rx="3" fill="#183049" stroke="#3d607f"/><text x="94" y="421" text-anchor="middle" class="s" fill="#cfe0ef">VLAN 10 R&amp;D</text><text x="94" y="433" text-anchor="middle" class="s" font-size="9">192.168.10.0/24</text>
+<rect x="155" y="408" width="108" height="30" rx="3" fill="#183049" stroke="#3d607f"/><text x="209" y="421" text-anchor="middle" class="s" fill="#cfe0ef">VLAN 20 QA</text><text x="209" y="433" text-anchor="middle" class="s" font-size="9">192.168.20.0/24</text>
+<rect x="40" y="444" width="108" height="30" rx="3" fill="#183049" stroke="#3d607f"/><text x="94" y="457" text-anchor="middle" class="s" fill="#cfe0ef">VLAN 30 TS-HQ</text><text x="94" y="469" text-anchor="middle" class="s" font-size="9">192.168.30.0/24</text>
+<rect x="155" y="444" width="108" height="30" rx="3" fill="#183049" stroke="#3d607f"/><text x="209" y="457" text-anchor="middle" class="s" fill="#cfe0ef">VLAN 40 ADM</text><text x="209" y="469" text-anchor="middle" class="s" font-size="9">192.168.40.0/24</text>
+<rect x="370" y="252" width="110" height="150" rx="6" fill="#0f3a3a" stroke="#3fb8af"/><text x="425" y="272" text-anchor="middle" class="n" fill="#7fe0d6">VLAN 50 서버팜</text><text x="425" y="292" text-anchor="middle" class="s">192.168.50.0/24</text><text x="425" y="312" text-anchor="middle" class="s">파일 서버 .11</text><text x="425" y="330" text-anchor="middle" class="s">포털 서버 .15</text><text x="425" y="350" text-anchor="middle" class="s">NAT 80, 443만</text>
+<line x1="210" y1="278" x2="370" y2="290" stroke="#5f84a8" stroke-width="2"/>
+<rect x="222" y="258" width="71.6" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="257.8" y="272" text-anchor="middle" class="t" fill="#3fb8af">부서 간 ACL</text>
+<rect x="222" y="358" width="129.2" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="286.6" y="372" text-anchor="middle" class="t" fill="#3fb8af">vty access-class</text>
+<line x1="210" y1="362" x2="290" y2="362" stroke="none"/>
+<rect x="640" y="214" width="336" height="190" rx="8" fill="#12263a" stroke="#2f4b66"/><text x="656" y="236" class="z" fill="#7fb2e5">지사 (BR)</text>
+<rect x="656" y="252" width="170" height="52" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="741.0" y="271" text-anchor="middle" class="n">SC-BR-R1</text><text x="741.0" y="287" text-anchor="middle" class="s">Loopback0 192.168.255.2</text>
+<rect x="842" y="252" width="118" height="52" rx="3" fill="#183049" stroke="#3d607f"/><text x="901" y="274" text-anchor="middle" class="s" fill="#cfe0ef">VLAN 60 TS-BR</text><text x="901" y="290" text-anchor="middle" class="s" font-size="9">192.168.60.0/24</text>
+<line x1="826" y1="278" x2="842" y2="278" stroke="#5f84a8" stroke-width="2"/>
+<text x="656" y="340" class="s">PAT 인터넷 회선 203.0.113.16/30</text><text x="656" y="360" class="s">DHCP 릴레이 192.168.255.1</text>
+<rect x="24" y="530" width="470" height="90" rx="8" fill="#241a2e" stroke="#9a7bc7"/><text x="40" y="552" class="z" fill="#c4a8ec">인수 회사 블루워치 (분리 구역)</text>
+<rect x="40" y="562" width="150" height="48" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="115.0" y="581" text-anchor="middle" class="n">BW-R1</text><text x="115.0" y="597" text-anchor="middle" class="s">172.16.10.0/24</text>
+<text x="210" y="590" class="s">서버팜 경로만 광고, 경로 11개 → 1개</text>
+<line x1="210" y1="268" x2="260" y2="268" stroke="none"/>
+<path d="M 495 300 L 640 300" stroke="#5f84a8" stroke-width="3"/>
+<rect x="515" y="262" width="71.6" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="550.8" y="276" text-anchor="middle" class="t" fill="#3fb8af">OSPF MD5</text>
+<text x="500" y="320" class="l">주 회선 192.168.70.0/24</text>
+<path d="M 494 366 L 640 366" stroke="#3fb8af" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="520" y="336" width="114.8" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="577.4" y="350" text-anchor="middle" class="t" fill="#3fb8af">GRE + IPsec 터널</text>
+<text x="500" y="392" class="l">Tunnel0 192.168.99.0/30</text>
+<path d="M 125 252 L 125 172" stroke="#e0a458" stroke-width="2"/>
+<rect x="135" y="194" width="114.8" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="192.4" y="208" text-anchor="middle" class="t" fill="#3fb8af">경계 ACL, 정적 NAT</text>
+<path d="M 125 388 L 125 400" stroke="none"/><path d="M 260 484 L 260 530" stroke="#9a7bc7" stroke-width="2"/>
+<rect x="272" y="496" width="143.6" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="343.8" y="510" text-anchor="middle" class="t" fill="#3fb8af">EIGRP MD5, ACL 110</text>
+<text x="272" y="526" class="l">172.16.20.0/30</text>
+<path d="M 930 252 L 930 172 L 560 150" fill="none" stroke="none"/>
+<path d="M 900 214 L 900 172" stroke="#e0a458" stroke-width="2"/>
+<rect x="906" y="186" width="35.6" height="20" rx="3" fill="#0d1b2a" stroke="#3fb8af"/><text x="923.8" y="200" text-anchor="middle" class="t" fill="#3fb8af">PAT</text>
+<rect x="520" y="440" width="456" height="180" rx="8" fill="#10281f" stroke="#3fb870"/><text x="536" y="462" class="z" fill="#6fe0a0">구역 방화벽 시범 (13일차)</text>
+<rect x="536" y="478" width="130" height="48" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="601.0" y="497" text-anchor="middle" class="n">INSIDE</text><text x="601.0" y="513" text-anchor="middle" class="s">192.168.120.0/24</text>
+<rect x="536" y="550" width="130" height="48" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="601.0" y="569" text-anchor="middle" class="n">DMZ</text><text x="601.0" y="585" text-anchor="middle" class="s">192.168.121.0/24</text>
+<rect x="716" y="514" width="140" height="48" rx="4" fill="#1b3550" stroke="#5f84a8"/><text x="786.0" y="533" text-anchor="middle" class="n">SC-HQ-ZFW1</text><text x="786.0" y="549" text-anchor="middle" class="s">OUTSIDE 203.0.113.3</text>
+<line x1="666" y1="502" x2="716" y2="530" stroke="#6fe0a0"/><line x1="666" y1="574" x2="716" y2="546" stroke="#6fe0a0"/>
+<text x="868" y="522" class="s" fill="#cfe9d9">밖에서 DMZ 웹만 허용</text><text x="868" y="540" class="s" fill="#cfe9d9">안에서 시작한 통신만 응답 허용</text><text x="868" y="558" class="s" fill="#cfe9d9">밖에서 INSIDE 차단</text>
 
-  <!-- 본사 -->
-  <rect x="30" y="112" width="520" height="352" rx="12" fill="#EAF2FB" stroke="#1B3A63" stroke-width="1.5"/>
-  <text x="46" y="136" font-size="14" font-weight="700" fill="#1B3A63">본사 (판교)</text>
-
-  <rect x="330" y="150" width="200" height="56" rx="8" fill="#0B2A4A"/>
-  <text x="430" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">SC-HQ-R1</text>
-  <text x="430" y="193" text-anchor="middle" font-size="11" fill="#BFD3EA">라우터 ISR4331</text>
-
-  <rect x="60" y="150" width="200" height="56" rx="8" fill="#0E7C86"/>
-  <text x="160" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">SC-HQ-DSW1</text>
-  <text x="160" y="193" text-anchor="middle" font-size="11" fill="#D2F1F3">L3 스위치</text>
-
-  <line x1="260" y1="178" x2="330" y2="178" stroke="#0E7C86" stroke-width="3"/>
-  <text x="295" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#0E7C86">HSRP</text>
-
-  <line x1="160" y1="206" x2="160" y2="236" stroke="#7FA3C7" stroke-width="2"/>
-  <line x1="430" y1="206" x2="430" y2="236" stroke="#7FA3C7" stroke-width="2"/>
-  <rect x="50" y="236" width="452" height="6" rx="3" fill="#7FA3C7"/>
-
-  <g font-size="13" font-weight="700" fill="#1B3A63" text-anchor="middle">
-    <rect x="50" y="256" width="84" height="46" rx="8" fill="#FFFFFF" stroke="#7FA3C7"/><text x="92" y="284">연구개발</text>
-    <rect x="142" y="256" width="84" height="46" rx="8" fill="#FFFFFF" stroke="#7FA3C7"/><text x="184" y="284">품질보증</text>
-    <rect x="234" y="256" width="84" height="46" rx="8" fill="#FFFFFF" stroke="#7FA3C7"/><text x="276" y="284">기술지원</text>
-    <rect x="326" y="256" width="84" height="46" rx="8" fill="#FFFFFF" stroke="#7FA3C7"/><text x="368" y="284">경영지원</text>
-    <rect x="418" y="256" width="84" height="46" rx="8" fill="#FFFFFF" stroke="#7FA3C7"/><text x="460" y="278">서버팜</text>
-  </g>
-  <text x="460" y="293" text-anchor="middle" font-size="10" fill="#4C6A8C">포털 포함</text>
-  <text x="50" y="320" font-size="11" fill="#4C6A8C">부서별 VLAN 10, 20, 30, 40, 50 (부서 간 ACL 적용)</text>
-
-  <text x="50" y="352" font-size="12" font-weight="700" fill="#8A5A00">관리망 VLAN 100</text>
-  <rect x="50" y="362" width="110" height="40" rx="8" fill="#FFF4D6" stroke="#E0A800"/>
-  <text x="105" y="387" text-anchor="middle" font-size="13" font-weight="700" fill="#6B4800">Admin-PC</text>
-  <rect x="172" y="362" width="110" height="40" rx="8" fill="#FFF4D6" stroke="#E0A800"/>
-  <text x="227" y="387" text-anchor="middle" font-size="13" font-weight="700" fill="#6B4800">Log-Server</text>
-  <text x="296" y="387" font-size="11" fill="#6B4800">관리자 PC만 장비 접속, 로그 중앙 수집</text>
-  <text x="50" y="440" font-size="11" fill="#4C6A8C">DHCP 서버, DHCP 스누핑, vty 접속 제한</text>
-
-  <!-- 지사 -->
-  <rect x="640" y="112" width="250" height="132" rx="12" fill="#EAF2FB" stroke="#1B3A63" stroke-width="1.5"/>
-  <text x="656" y="136" font-size="14" font-weight="700" fill="#1B3A63">지사 (부산)</text>
-  <rect x="665" y="150" width="200" height="56" rx="8" fill="#0B2A4A"/>
-  <text x="765" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">SC-BR-R1</text>
-  <text x="765" y="193" text-anchor="middle" font-size="11" fill="#BFD3EA">라우터 2901</text>
-  <text x="765" y="230" text-anchor="middle" font-size="11" fill="#4C6A8C">기술지원팀 (고객지원센터)</text>
-
-  <!-- 인수 회사 -->
-  <rect x="640" y="320" width="250" height="132" rx="12" fill="#F3EEFB" stroke="#5B3F8C" stroke-width="1.5"/>
-  <text x="656" y="344" font-size="14" font-weight="700" fill="#5B3F8C">인수 회사 (블루워치)</text>
-  <rect x="665" y="360" width="200" height="56" rx="8" fill="#5B3F8C"/>
-  <text x="765" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">BW-R1</text>
-  <text x="765" y="403" text-anchor="middle" font-size="11" fill="#E4D9F5">라우터 2901</text>
-  <text x="765" y="438" text-anchor="middle" font-size="11" fill="#5B3F8C">서버팜 경로만 공개</text>
-
-  <!-- 회선 -->
-  <line x1="530" y1="162" x2="665" y2="162" stroke="#0E7C86" stroke-width="5"/>
-  <text x="606" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0E7C86">주 회선 OSPF + MD5</text>
-  <line x1="530" y1="196" x2="665" y2="196" stroke="#E08A00" stroke-width="3" stroke-dasharray="8 6"/>
-  <text x="606" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B36B00">예비 GRE 터널 + IPsec</text>
-  <path d="M765 150 V46 H530" fill="none" stroke="#0B2A4A" stroke-width="3"/>
-  <text x="776" y="100" font-size="11" fill="#0B2A4A">지사 전용 인터넷, PAT</text>
-  <path d="M515 206 V388 H665" fill="none" stroke="#5B3F8C" stroke-width="3"/>
-  <text x="590" y="380" text-anchor="middle" font-size="11" font-weight="700" fill="#5B3F8C">EIGRP + ACL</text>
-
-  <!-- 구역 방화벽 시범 -->
-  <rect x="30" y="484" width="860" height="86" rx="12" fill="#EEF8F0" stroke="#2E7D4F" stroke-width="1.5"/>
-  <text x="46" y="506" font-size="14" font-weight="700" fill="#2E7D4F">구역 방화벽 시범 (13일차)</text>
-  <rect x="50" y="518" width="190" height="40" rx="8" fill="#0B2A4A"/>
-  <text x="145" y="535" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">인터넷 구간 (VLAN 110)</text>
-  <text x="145" y="550" text-anchor="middle" font-size="10.5" fill="#BFD3EA">OUTSIDE 203.0.113.3</text>
-  <line x1="240" y1="538" x2="330" y2="538" stroke="#2E7D4F" stroke-width="3"/>
-  <rect x="330" y="514" width="200" height="48" rx="8" fill="#2E7D4F"/>
-  <text x="430" y="534" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">SC-HQ-ZFW1</text>
-  <text x="430" y="551" text-anchor="middle" font-size="11" fill="#D7F0DF">라우터 2911, 구역 방화벽</text>
-  <line x1="530" y1="528" x2="600" y2="528" stroke="#2E7D4F" stroke-width="3"/>
-  <rect x="600" y="514" width="130" height="30" rx="8" fill="#FFFFFF" stroke="#2E7D4F"/>
-  <text x="665" y="533" text-anchor="middle" font-size="12" font-weight="700" fill="#1F5C39">DMZ 웹 서버 (80만)</text>
-  <line x1="530" y1="548" x2="600" y2="548" stroke="#2E7D4F" stroke-width="3"/>
-  <rect x="600" y="548" width="130" height="18" rx="6" fill="#FFFFFF" stroke="#2E7D4F"/>
-  <text x="665" y="561" text-anchor="middle" font-size="11" font-weight="700" fill="#1F5C39">INSIDE 내부 PC</text>
-  <text x="745" y="533" font-size="11" fill="#1F5C39">밖에서는 웹만 도달</text>
-  <text x="745" y="560" font-size="11" fill="#1F5C39">안에서 시작한 통신만 응답 허용</text>
 </svg>
