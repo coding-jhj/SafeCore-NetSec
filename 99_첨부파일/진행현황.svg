@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 802" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"><rect width="1100" height="802" fill="#fff"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#12324d">요구사항 진행 현황 (총 199개)</text>
+<rect x="24" y="46" width="14" height="14" rx="3" fill="#1f9d63"/><text x="44" y="58" font-size="12" fill="#1b2a3a">완료</text>
+<rect x="100" y="46" width="14" height="14" rx="3" fill="#e0a030"/><text x="120" y="58" font-size="12" fill="#1b2a3a">부분</text>
+<rect x="176" y="46" width="14" height="14" rx="3" fill="#6f8aa6"/><text x="196" y="58" font-size="12" fill="#1b2a3a">한계 기록</text>
+<rect x="291" y="46" width="14" height="14" rx="3" fill="#dfe6ed"/><text x="311" y="58" font-size="12" fill="#1b2a3a">미착수</text>
+<text x="24" y="90" font-size="13" fill="#1b2a3a">D1 접근 제어와 분할</text>
+<rect x="400" y="76" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="76" width="50" height="16" fill="#e0a030"/>
+<rect x="500" y="76" width="150" height="16" fill="#dfe6ed"/>
+<text x="658" y="89" font-size="12" fill="#44617d">5개</text>
+<text x="24" y="114" font-size="13" fill="#1b2a3a">D2 스위치 보안</text>
+<rect x="400" y="100" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="100" width="100" height="16" fill="#e0a030"/>
+<rect x="550" y="100" width="250" height="16" fill="#dfe6ed"/>
+<text x="808" y="113" font-size="12" fill="#44617d">8개</text>
+<text x="24" y="138" font-size="13" fill="#1b2a3a">D3 장비 관리 보안</text>
+<rect x="400" y="124" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="124" width="100" height="16" fill="#e0a030"/>
+<rect x="550" y="124" width="350" height="16" fill="#dfe6ed"/>
+<text x="908" y="137" font-size="12" fill="#44617d">10개</text>
+<text x="24" y="162" font-size="13" fill="#1b2a3a">D4 라우팅 보안</text>
+<rect x="400" y="148" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="148" width="50" height="16" fill="#e0a030"/>
+<rect x="500" y="148" width="50" height="16" fill="#6f8aa6"/>
+<rect x="550" y="148" width="50" height="16" fill="#dfe6ed"/>
+<text x="608" y="161" font-size="12" fill="#44617d">4개</text>
+<text x="24" y="186" font-size="13" fill="#1b2a3a">D5 암호화와 VPN</text>
+<rect x="400" y="172" width="150" height="16" fill="#e0a030"/>
+<rect x="550" y="172" width="100" height="16" fill="#dfe6ed"/>
+<text x="658" y="185" font-size="12" fill="#44617d">5개</text>
+<text x="24" y="210" font-size="13" fill="#1b2a3a">D6 가용성과 복원력</text>
+<rect x="400" y="196" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="196" width="250" height="16" fill="#dfe6ed"/>
+<text x="708" y="209" font-size="12" fill="#44617d">6개</text>
+<text x="24" y="234" font-size="13" fill="#1b2a3a">D7 탐지, 로그, 모니터링</text>
+<rect x="400" y="220" width="100" height="16" fill="#e0a030"/>
+<rect x="500" y="220" width="150" height="16" fill="#dfe6ed"/>
+<text x="658" y="233" font-size="12" fill="#44617d">5개</text>
+<text x="24" y="258" font-size="13" fill="#1b2a3a">D8 침해사고 대응</text>
+<rect x="400" y="244" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="244" width="150" height="16" fill="#dfe6ed"/>
+<text x="608" y="257" font-size="12" fill="#44617d">4개</text>
+<text x="24" y="282" font-size="13" fill="#1b2a3a">D9 위협 모델링과 거버넌스</text>
+<rect x="400" y="268" width="250" height="16" fill="#e0a030"/>
+<rect x="650" y="268" width="150" height="16" fill="#dfe6ed"/>
+<text x="808" y="281" font-size="12" fill="#44617d">8개</text>
+<text x="24" y="306" font-size="13" fill="#1b2a3a">D10 검증</text>
+<rect x="400" y="292" width="100" height="16" fill="#e0a030"/>
+<rect x="500" y="292" width="100" height="16" fill="#dfe6ed"/>
+<text x="608" y="305" font-size="12" fill="#44617d">4개</text>
+<text x="24" y="330" font-size="13" fill="#1b2a3a">D11 범위 밖 영역</text>
+<rect x="400" y="316" width="250" height="16" fill="#dfe6ed"/>
+<text x="658" y="329" font-size="12" fill="#44617d">5개</text>
+<text x="24" y="354" font-size="13" fill="#1b2a3a">D12 프로토콜과 패킷 분석</text>
+<rect x="400" y="340" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="340" width="450" height="16" fill="#dfe6ed"/>
+<text x="908" y="353" font-size="12" fill="#44617d">10개</text>
+<text x="24" y="378" font-size="13" fill="#1b2a3a">D13 방화벽과 접근 통제</text>
+<rect x="400" y="364" width="250" height="16" fill="#1f9d63"/>
+<rect x="650" y="364" width="100" height="16" fill="#e0a030"/>
+<rect x="750" y="364" width="150" height="16" fill="#dfe6ed"/>
+<text x="908" y="377" font-size="12" fill="#44617d">10개</text>
+<text x="24" y="402" font-size="13" fill="#1b2a3a">D14 침입 탐지와 방지</text>
+<rect x="400" y="388" width="300" height="16" fill="#dfe6ed"/>
+<text x="708" y="401" font-size="12" fill="#44617d">6개</text>
+<text x="24" y="426" font-size="13" fill="#1b2a3a">D15 공격 기법 이해</text>
+<rect x="400" y="412" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="412" width="400" height="16" fill="#dfe6ed"/>
+<text x="858" y="425" font-size="12" fill="#44617d">9개</text>
+<text x="24" y="450" font-size="13" fill="#1b2a3a">D16 2계층과 3계층 인프라 보안</text>
+<rect x="400" y="436" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="436" width="450" height="16" fill="#dfe6ed"/>
+<text x="908" y="449" font-size="12" fill="#44617d">10개</text>
+<text x="24" y="474" font-size="13" fill="#1b2a3a">D17 인증, 인가, 접근 통제</text>
+<rect x="400" y="460" width="400" height="16" fill="#dfe6ed"/>
+<text x="808" y="473" font-size="12" fill="#44617d">8개</text>
+<text x="24" y="498" font-size="13" fill="#1b2a3a">D18 암호, PKI, VPN</text>
+<rect x="400" y="484" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="484" width="500" height="16" fill="#dfe6ed"/>
+<text x="958" y="497" font-size="12" fill="#44617d">11개</text>
+<text x="24" y="522" font-size="13" fill="#1b2a3a">D19 무선, 모바일, IoT, OT</text>
+<rect x="400" y="508" width="300" height="16" fill="#dfe6ed"/>
+<text x="708" y="521" font-size="12" fill="#44617d">6개</text>
+<text x="24" y="546" font-size="13" fill="#1b2a3a">D20 로그, 모니터링, SIEM</text>
+<rect x="400" y="532" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="532" width="450" height="16" fill="#dfe6ed"/>
+<text x="908" y="545" font-size="12" fill="#44617d">10개</text>
+<text x="24" y="570" font-size="13" fill="#1b2a3a">D21 침해사고 대응, 포렌식, 위협 인텔리전스</text>
+<rect x="400" y="556" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="556" width="300" height="16" fill="#dfe6ed"/>
+<text x="758" y="569" font-size="12" fill="#44617d">7개</text>
+<text x="24" y="594" font-size="13" fill="#1b2a3a">D22 클라우드, 가상화, 컨테이너</text>
+<rect x="400" y="580" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="580" width="400" height="16" fill="#dfe6ed"/>
+<text x="858" y="593" font-size="12" fill="#44617d">9개</text>
+<text x="24" y="618" font-size="13" fill="#1b2a3a">D23 아키텍처: 제로 트러스트, SASE, 분할 설계</text>
+<rect x="400" y="604" width="50" height="16" fill="#1f9d63"/>
+<rect x="450" y="604" width="450" height="16" fill="#dfe6ed"/>
+<text x="908" y="617" font-size="12" fill="#44617d">10개</text>
+<text x="24" y="642" font-size="13" fill="#1b2a3a">D24 가용성과 복원력</text>
+<rect x="400" y="628" width="250" height="16" fill="#dfe6ed"/>
+<text x="658" y="641" font-size="12" fill="#44617d">5개</text>
+<text x="24" y="666" font-size="13" fill="#1b2a3a">D25 자동화, 프로그래밍, AI</text>
+<rect x="400" y="652" width="350" height="16" fill="#dfe6ed"/>
+<text x="758" y="665" font-size="12" fill="#44617d">7개</text>
+<text x="24" y="690" font-size="13" fill="#1b2a3a">D26 거버넌스, 위험, 규정, 자격 대조</text>
+<rect x="400" y="676" width="50" height="16" fill="#e0a030"/>
+<rect x="450" y="676" width="300" height="16" fill="#dfe6ed"/>
+<text x="758" y="689" font-size="12" fill="#44617d">7개</text>
+<text x="24" y="714" font-size="13" fill="#1b2a3a">D27 웹, 이메일, 애플리케이션</text>
+<rect x="400" y="700" width="100" height="16" fill="#e0a030"/>
+<rect x="500" y="700" width="150" height="16" fill="#dfe6ed"/>
+<text x="658" y="713" font-size="12" fill="#44617d">5개</text>
+<text x="24" y="738" font-size="13" fill="#1b2a3a">D28 엔드포인트 연계</text>
+<rect x="400" y="724" width="250" height="16" fill="#dfe6ed"/>
+<text x="658" y="737" font-size="12" fill="#44617d">5개</text>
+</svg>
