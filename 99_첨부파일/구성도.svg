@@ -138,7 +138,7 @@
 <circle cx="40" cy="680" r="12" fill="#12324d"/><text x="40" y="685" text-anchor="middle" class="c">1</text>
 <text x="60" y="684" class="lg" text-anchor="start">GRE + IPsec 터널(ESP AES 256, SHA)로 인터넷 구간 암호화</text>
 <circle cx="40" cy="702" r="12" fill="#12324d"/><text x="40" y="707" text-anchor="middle" class="c">2</text>
-<text x="60" y="706" class="lg" text-anchor="start">HQ 경계 ACL, 포털 80과 443만 정적 NAT</text>
+<text x="60" y="706" class="lg" text-anchor="start">HQ 인터넷 접점: 포털 80과 443만 정적 NAT</text>
 <circle cx="40" cy="724" r="12" fill="#12324d"/><text x="40" y="729" text-anchor="middle" class="c">3</text>
 <text x="60" y="728" class="lg" text-anchor="start">OSPF 인터페이스 MD5 인증(주 회선)</text>
 <circle cx="40" cy="746" r="12" fill="#12324d"/><text x="40" y="751" text-anchor="middle" class="c">4</text>
