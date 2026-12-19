@@ -41,7 +41,7 @@ IKE와 IPsec이라는 용어는 흔히 섞어 쓰지만 같은 것이 아닙니�
 |------|------|--------------|
 | IKE 버전 | IKEv2 | IKEv1 |
 | 암호화 | AES-GCM, AES-CTR, AES-CBC, AES-CCM (128, 192, 256비트) | TDEA(3DES) |
-| 무결성와 PRF | HMAC-SHA256, SHA384, SHA512 | HMAC-SHA-1 |
+| 무결성과 PRF | HMAC-SHA256, SHA384, SHA512 | HMAC-SHA-1 |
 | DH 그룹 | DH 14에서 21 | (DH 31과 32는 예상 항목) |
 | 상대 인증 | RSA, DSA, ECDSA의 128비트 보안 강도(예: RSA 3072비트 이상) | 112비트 미만의 보안 강도 |
 | IKE 수명 | 24시간 | |
@@ -61,7 +61,7 @@ SafeCore 11일차의 IPsec 설정은 다음과 같습니다([11일차 학습문�
 | ISAKMP 정책 DH 그룹 | 2 | 권고(DH 14에서 21)에 들지 않음 |
 | ESP 암호화 | `esp-aes 256` | AES는 권고 |
 | ISAKMP 수명 | 86400초(24시간) | 표의 IKE 수명 24시간과 같음 |
-| IPsec 보호 대상 | GRE 트래픽 | 터널 모드 구성은 IPsec 모드 항목에서 확인 |
+| IPsec 보호 대상 | GRE 트래픽 | 표 1은 모드가 아닌 알고리즘 항목이라 직접 비교 대상 아님 |
 
 ## 7. 공격과 방어
 
