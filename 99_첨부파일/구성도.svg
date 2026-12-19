@@ -1,33 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
-<style>.n{font-size:14px;font-weight:700;fill:#12324d}.s2{font-size:12px;fill:#44617d}.s{font-size:12px;fill:#1b2a3a}.z{font-size:13px;font-weight:700;letter-spacing:.5px}.c{font-size:13px;font-weight:700;fill:#fff}.h{font-size:19px;font-weight:700;fill:#12324d}.lg{font-size:13px;fill:#1b2a3a}.lb{font-size:13px;font-weight:700;fill:#12324d}</style>
-<rect width="1100" height="800" fill="#ffffff"/>
+<style>.n{font-size:14px;font-weight:700;fill:#12324d}.s2{font-size:12px;fill:#44617d}.s{font-size:12px;fill:#1b2a3a}.z{font-size:13px;font-weight:700;letter-spacing:.5px}.c{font-size:13px;font-weight:700;fill:#fff}.h{font-size:19px;font-weight:700;fill:#12324d}.lg{font-size:13px;fill:#1b2a3a}.zt{font-size:13px;font-weight:700;fill:#fff}.tr{font-size:12px;font-weight:700}.lb{font-size:13px;font-weight:700;fill:#12324d}</style>
+<defs><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#12324d" flood-opacity=".18"/></filter></defs><rect width="1100" height="800" fill="#ffffff"/>
 <text x="24" y="34" class="h" text-anchor="start">SafeCore-NetSec 구역과 통제 지점</text>
 <text x="24" y="54" class="s2" text-anchor="start">원 안의 번호는 해당 경계나 장비에 적용한 통제이며, 아래 표에 설명했습니다.</text>
-<rect x="20" y="70" width="1060" height="115" rx="8" fill="#fff3e0" stroke="#e09a3a" stroke-width="1.5" stroke-dasharray="7 5"/>
-<text x="36" y="92" class="z" text-anchor="start" fill="#b36a00">INTERNET (비신뢰 구역)</text>
-<rect x="470" y="97" width="200" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<circle cx="494" cy="123.0" r="13" fill="#12324d"/><path d="M486 123.0 H502 M494 115.0 V131.0" stroke="#fff" stroke-width="2"/><path d="M486 123.0 l3 -3 m-3 3 l3 3 M502 123.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
-<text x="516" y="119" class="n" text-anchor="start">ISP-R1</text>
-<text x="516" y="137" class="s2" text-anchor="start">203.0.113.0/28, .16/30, .20/30</text>
-<rect x="900" y="97" width="170" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="912" y="114.0" width="24" height="15" rx="2" fill="#12324d"/><rect x="918" y="131.0" width="12" height="3" fill="#12324d"/>
-<text x="946" y="119" class="n" text-anchor="start">Customer-PC</text>
-<text x="946" y="137" class="s2" text-anchor="start">198.51.100.10</text>
-<path d="M670 110 H900" fill="none" stroke="#e09a3a" stroke-width="2.5" stroke-linejoin="round"/>
-<rect x="20" y="205" width="640" height="300" rx="8" fill="#eef5fc" stroke="#7aa3cc" stroke-width="1.5"/>
-<text x="36" y="227" class="z" text-anchor="start" fill="#2d5f8f">본사 (HQ)</text>
-<rect x="700" y="205" width="380" height="200" rx="8" fill="#eef5fc" stroke="#7aa3cc" stroke-width="1.5"/>
-<text x="716" y="227" class="z" text-anchor="start" fill="#2d5f8f">지사 (BR)</text>
-<rect x="20" y="525" width="440" height="110" rx="8" fill="#f3ecfa" stroke="#9a7bc7" stroke-width="1.5"/>
-<text x="36" y="547" class="z" text-anchor="start" fill="#6b4a9e">인수 회사 블루워치 (분리 구역)</text>
-<rect x="680" y="425" width="400" height="215" rx="8" fill="#e9f7ef" stroke="#3fa56b" stroke-width="1.5"/>
-<text x="716" y="447" class="z" text-anchor="start" fill="#1f7a48">구역 방화벽 시범 (13일차)</text>
-<rect x="40" y="245" width="190" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<circle cx="64" cy="271.0" r="13" fill="#12324d"/><path d="M56 271.0 H72 M64 263.0 V279.0" stroke="#fff" stroke-width="2"/><path d="M56 271.0 l3 -3 m-3 3 l3 3 M72 271.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
+<rect x="20" y="75" width="1060" height="110" rx="10" fill="#fff6e8" stroke="#d98a1f" stroke-width="1.5"/>
+<rect x="36" y="63" width="124" height="24" rx="12" fill="#d98a1f"/>
+<text x="98.0" y="79" class="zt" text-anchor="middle">INTERNET</text>
+<rect x="986" y="64" width="78" height="22" rx="11" fill="#ffffff" stroke="#d98a1f" stroke-width="1.5"/>
+<text x="1025.0" y="79" class="tr" text-anchor="middle" fill="#b36a00">신뢰 낮음</text>
+<rect x="470" y="100" width="200" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="470" y="100" width="4" height="52" rx="2" fill="#12324d"/>
+<circle cx="496" cy="126.0" r="13" fill="#12324d"/><path d="M488 126.0 H504 M496 118.0 V134.0" stroke="#fff" stroke-width="2"/><path d="M488 126.0 l3 -3 m-3 3 l3 3 M504 126.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
+<text x="516" y="122" class="n" text-anchor="start">ISP-R1</text>
+<text x="516" y="140" class="s2" text-anchor="start">203.0.113.0/28, .16/30, .20/30</text>
+<rect x="900" y="100" width="170" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="900" y="100" width="4" height="52" rx="2" fill="#12324d"/>
+<rect x="914" y="117.0" width="24" height="15" rx="2" fill="#12324d"/><rect x="920" y="134.0" width="12" height="3" fill="#12324d"/>
+<text x="946" y="122" class="n" text-anchor="start">Customer-PC</text>
+<text x="946" y="140" class="s2" text-anchor="start">198.51.100.10</text>
+<path d="M670 113 H900" fill="none" stroke="#d98a1f" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="20" y="215" width="640" height="290" rx="10" fill="#eef4fb" stroke="#3d7ab8" stroke-width="1.5"/>
+<rect x="36" y="203" width="111" height="24" rx="12" fill="#3d7ab8"/>
+<text x="91.5" y="219" class="zt" text-anchor="middle">본사 (HQ)</text>
+<rect x="602" y="204" width="42" height="22" rx="11" fill="#ffffff" stroke="#3d7ab8" stroke-width="1.5"/>
+<text x="623.0" y="219" class="tr" text-anchor="middle" fill="#2d5f8f">신뢰</text>
+<rect x="700" y="215" width="380" height="190" rx="10" fill="#eef4fb" stroke="#3d7ab8" stroke-width="1.5"/>
+<rect x="716" y="203" width="111" height="24" rx="12" fill="#3d7ab8"/>
+<text x="771.5" y="219" class="zt" text-anchor="middle">지사 (BR)</text>
+<rect x="1022" y="204" width="42" height="22" rx="11" fill="#ffffff" stroke="#3d7ab8" stroke-width="1.5"/>
+<text x="1043.0" y="219" class="tr" text-anchor="middle" fill="#2d5f8f">신뢰</text>
+<rect x="20" y="535" width="440" height="100" rx="10" fill="#f4eefb" stroke="#8a63c0" stroke-width="1.5"/>
+<rect x="36" y="523" width="72" height="24" rx="12" fill="#8a63c0"/>
+<text x="72.0" y="539" class="zt" text-anchor="middle">블루워치</text>
+<rect x="366" y="524" width="78" height="22" rx="11" fill="#ffffff" stroke="#8a63c0" stroke-width="1.5"/>
+<text x="405.0" y="539" class="tr" text-anchor="middle" fill="#6b4a9e">분리 구역</text>
+<rect x="680" y="435" width="400" height="205" rx="10" fill="#eaf6ef" stroke="#2f9d63" stroke-width="1.5"/>
+<rect x="696" y="423" width="137" height="24" rx="12" fill="#2f9d63"/>
+<text x="764.5" y="439" class="zt" text-anchor="middle">구역 방화벽 시범</text>
+<rect x="974" y="424" width="90" height="22" rx="11" fill="#ffffff" stroke="#2f9d63" stroke-width="1.5"/>
+<text x="1019.0" y="439" class="tr" text-anchor="middle" fill="#1f7a48">DMZ 포함</text>
+<rect x="40" y="245" width="190" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="40" y="245" width="4" height="52" rx="2" fill="#12324d"/>
+<circle cx="66" cy="271.0" r="13" fill="#12324d"/><path d="M58 271.0 H74 M66 263.0 V279.0" stroke="#fff" stroke-width="2"/><path d="M58 271.0 l3 -3 m-3 3 l3 3 M74 271.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
 <text x="86" y="267" class="n" text-anchor="start">SC-HQ-R1</text>
 <text x="86" y="285" class="s2" text-anchor="start">Lo0 192.168.255.1</text>
-<rect x="40" y="335" width="190" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="50" y="352.0" width="28" height="18" rx="3" fill="#12324d"/><path d="M55 358.0 H73 M55 364.0 H73" stroke="#fff" stroke-width="1.8"/>
+<rect x="40" y="335" width="190" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="40" y="335" width="4" height="52" rx="2" fill="#12324d"/>
+<rect x="52" y="352.0" width="28" height="18" rx="3" fill="#12324d"/><path d="M57 358.0 H75 M57 364.0 H75" stroke="#fff" stroke-width="1.8"/>
 <text x="86" y="357" class="n" text-anchor="start">SC-HQ-DSW1</text>
 <text x="86" y="375" class="s2" text-anchor="start">HSRP, 스누핑</text>
 <path d="M135 297 V335" fill="none" stroke="#44617d" stroke-width="2.5" stroke-linejoin="round"/>
@@ -46,67 +65,75 @@
 <path d="M135 387 V411 H111 V435 M135 411 H263 V435 M135 411 H415 V435 M135 411 H567 V435" fill="none" stroke="#44617d" stroke-width="2" stroke-linejoin="round"/>
 <rect x="330" y="290" width="310" height="130" rx="6" fill="#e0f4f2" stroke="#2a9d8f" stroke-width="1.5"/>
 <text x="485" y="312" class="n" text-anchor="middle">VLAN 50 서버팜 192.168.50.0/24</text>
-<rect x="344" y="324" width="138" height="50" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="358" y="338.0" width="20" height="22" rx="2" fill="#12324d"/><path d="M362 344.0 H374 M362 349.0 H374 M362 354.0 H374" stroke="#fff" stroke-width="1.5"/>
+<rect x="344" y="324" width="138" height="50" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="344" y="324" width="4" height="50" rx="2" fill="#12324d"/>
+<rect x="360" y="338.0" width="20" height="22" rx="2" fill="#12324d"/><path d="M364 344.0 H376 M364 349.0 H376 M364 354.0 H376" stroke="#fff" stroke-width="1.5"/>
 <text x="390" y="346" class="n" text-anchor="start">파일 서버</text>
 <text x="390" y="364" class="s2" text-anchor="start">192.168.50.11</text>
-<rect x="490" y="324" width="138" height="50" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="504" y="338.0" width="20" height="22" rx="2" fill="#12324d"/><path d="M508 344.0 H520 M508 349.0 H520 M508 354.0 H520" stroke="#fff" stroke-width="1.5"/>
+<rect x="490" y="324" width="138" height="50" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="490" y="324" width="4" height="50" rx="2" fill="#12324d"/>
+<rect x="506" y="338.0" width="20" height="22" rx="2" fill="#12324d"/><path d="M510 344.0 H522 M510 349.0 H522 M510 354.0 H522" stroke="#fff" stroke-width="1.5"/>
 <text x="536" y="346" class="n" text-anchor="start">포털 서버</text>
 <text x="536" y="364" class="s2" text-anchor="start">192.168.50.15</text>
 <text x="485" y="396" class="s2" text-anchor="middle">포털 80, 443만 정적 NAT, 인수 회사에는 이 대역만 광고</text>
 <path d="M230 285 H280 V355 H330" fill="none" stroke="#44617d" stroke-width="2.5" stroke-linejoin="round"/>
-<rect x="712" y="245" width="170" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<circle cx="736" cy="271.0" r="13" fill="#12324d"/><path d="M728 271.0 H744 M736 263.0 V279.0" stroke="#fff" stroke-width="2"/><path d="M728 271.0 l3 -3 m-3 3 l3 3 M744 271.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
+<rect x="712" y="245" width="170" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="712" y="245" width="4" height="52" rx="2" fill="#12324d"/>
+<circle cx="738" cy="271.0" r="13" fill="#12324d"/><path d="M730 271.0 H746 M738 263.0 V279.0" stroke="#fff" stroke-width="2"/><path d="M730 271.0 l3 -3 m-3 3 l3 3 M746 271.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
 <text x="758" y="267" class="n" text-anchor="start">SC-BR-R1</text>
 <text x="758" y="285" class="s2" text-anchor="start">Lo0 192.168.255.2</text>
-<rect x="900" y="245" width="170" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="910" y="262.0" width="28" height="18" rx="3" fill="#12324d"/><path d="M915 268.0 H933 M915 274.0 H933" stroke="#fff" stroke-width="1.8"/>
+<rect x="900" y="245" width="170" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="900" y="245" width="4" height="52" rx="2" fill="#12324d"/>
+<rect x="912" y="262.0" width="28" height="18" rx="3" fill="#12324d"/><path d="M917 268.0 H935 M917 274.0 H935" stroke="#fff" stroke-width="1.8"/>
 <text x="946" y="267" class="n" text-anchor="start">VLAN 60 TS-BR</text>
 <text x="946" y="285" class="s2" text-anchor="start">192.168.60.0/24</text>
 <path d="M882 271 H900" fill="none" stroke="#44617d" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="720" y="330" class="s2" text-anchor="start">DHCP 릴레이 192.168.255.1</text>
 <text x="720" y="350" class="s2" text-anchor="start">PAT 인터넷 회선 203.0.113.16/30</text>
-<path d="M100 245 V122 H470" fill="none" stroke="#44617d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M175 245 V122 H470" fill="none" stroke="#44617d" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M870 245 V122 H670" fill="none" stroke="#44617d" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M170 245 V160 H800 V245" fill="none" stroke="#1f9d63" stroke-width="5" stroke-linejoin="round"/>
+<path d="M215 245 V160 H840 V245" fill="none" stroke="#1f9d63" stroke-width="5" stroke-linejoin="round"/>
 <rect x="335" y="148" width="230" height="24" rx="12" fill="#e3f6ec" stroke="#1f9d63" stroke-width="1.5"/>
 <text x="450" y="165" class="s" text-anchor="middle" fill="#1f7a48">GRE + IPsec 터널 192.168.99.0/30</text>
 <path d="M230 262 H712" fill="none" stroke="#44617d" stroke-width="3" stroke-linejoin="round"/>
 <text x="470" y="254" class="s2" text-anchor="middle">주 회선 192.168.70.0/24</text>
-<path d="M135 505 V525 " fill="none" stroke="#9a7bc7" stroke-width="3" stroke-linejoin="round"/>
-<path d="M135 487 V525" fill="none" stroke="#9a7bc7" stroke-width="3" stroke-linejoin="round"/>
-<rect x="40" y="560" width="190" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<circle cx="64" cy="586.0" r="13" fill="#12324d"/><path d="M56 586.0 H72 M64 578.0 V594.0" stroke="#fff" stroke-width="2"/><path d="M56 586.0 l3 -3 m-3 3 l3 3 M72 586.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
+<path d="M135 505 V535" fill="none" stroke="#9a7bc7" stroke-width="3" stroke-linejoin="round"/>
+<path d="M135 487 V535" fill="none" stroke="#9a7bc7" stroke-width="3" stroke-linejoin="round"/>
+<rect x="40" y="560" width="190" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="40" y="560" width="4" height="52" rx="2" fill="#12324d"/>
+<circle cx="66" cy="586.0" r="13" fill="#12324d"/><path d="M58 586.0 H74 M66 578.0 V594.0" stroke="#fff" stroke-width="2"/><path d="M58 586.0 l3 -3 m-3 3 l3 3 M74 586.0 l-3 -3 m3 3 l-3 3" stroke="#fff" stroke-width="1.5" fill="none"/>
 <text x="86" y="582" class="n" text-anchor="start">BW-R1</text>
 <text x="86" y="600" class="s2" text-anchor="start">172.16.10.0/24</text>
 <text x="250" y="586" class="s2" text-anchor="start">서버팜 경로만 광고, 경로 11개 → 1개</text>
 <text x="250" y="606" class="s2" text-anchor="start">HQ와 172.16.20.0/30으로 연결</text>
-<rect x="696" y="465" width="160" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="708" y="482.0" width="24" height="15" rx="2" fill="#12324d"/><rect x="714" y="499.0" width="12" height="3" fill="#12324d"/>
+<rect x="696" y="465" width="160" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="696" y="465" width="4" height="52" rx="2" fill="#12324d"/>
+<rect x="710" y="482.0" width="24" height="15" rx="2" fill="#12324d"/><rect x="716" y="499.0" width="12" height="3" fill="#12324d"/>
 <text x="742" y="487" class="n" text-anchor="start">INSIDE</text>
 <text x="742" y="505" class="s2" text-anchor="start">192.168.120.0/24</text>
-<rect x="696" y="545" width="160" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="710" y="560.0" width="20" height="22" rx="2" fill="#12324d"/><path d="M714 566.0 H726 M714 571.0 H726 M714 576.0 H726" stroke="#fff" stroke-width="1.5"/>
+<rect x="696" y="545" width="160" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="696" y="545" width="4" height="52" rx="2" fill="#12324d"/>
+<rect x="712" y="560.0" width="20" height="22" rx="2" fill="#12324d"/><path d="M716 566.0 H728 M716 571.0 H728 M716 576.0 H728" stroke="#fff" stroke-width="1.5"/>
 <text x="742" y="567" class="n" text-anchor="start">DMZ 웹 서버</text>
 <text x="742" y="585" class="s2" text-anchor="start">192.168.121.0/24</text>
-<rect x="890" y="505" width="185" height="52" rx="6" fill="#ffffff" stroke="#12324d" stroke-width="1.5"/>
-<rect x="900" y="520.0" width="28" height="22" rx="2" fill="#b3402a"/><path d="M900 528.0 H928 M900 535.0 H928 M910 520.0 V528.0 M919 528.0 V535.0 M910 535.0 V542.0" stroke="#fff" stroke-width="1.5"/>
+<rect x="890" y="505" width="185" height="52" rx="7" fill="#ffffff" stroke="#c3d0dc" stroke-width="1" filter="url(#sh)"/>
+<rect x="890" y="505" width="4" height="52" rx="2" fill="#12324d"/>
+<rect x="902" y="520.0" width="28" height="22" rx="2" fill="#b3402a"/><path d="M902 528.0 H930 M902 535.0 H930 M912 520.0 V528.0 M921 528.0 V535.0 M912 535.0 V542.0" stroke="#fff" stroke-width="1.5"/>
 <text x="936" y="527" class="n" text-anchor="start">SC-HQ-ZFW1</text>
 <text x="936" y="545" class="s2" text-anchor="start">OUTSIDE 203.0.113.3/28</text>
 <path d="M856 491 H873 V525 H890" fill="none" stroke="#3fa56b" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M856 571 H873 V541 H890" fill="none" stroke="#3fa56b" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="700" y="612" class="s2" text-anchor="start">VLAN 110 인터넷 구간에 접속, 밖에서는 DMZ 웹만 허용</text>
 <text x="700" y="630" class="s2" text-anchor="start">안에서 시작한 통신만 응답 허용, 밖에서 INSIDE 차단</text>
-<circle cx="800" cy="200" r="12" fill="#12324d"/><text x="800" y="205" text-anchor="middle" class="c">1</text>
-<circle cx="100" cy="200" r="12" fill="#12324d"/><text x="100" y="205" text-anchor="middle" class="c">2</text>
-<circle cx="870" cy="200" r="12" fill="#12324d"/><text x="870" y="205" text-anchor="middle" class="c">9</text>
+<circle cx="840" cy="196" r="12" fill="#12324d"/><text x="840" y="201" text-anchor="middle" class="c">1</text>
+<circle cx="175" cy="196" r="12" fill="#12324d"/><text x="175" y="201" text-anchor="middle" class="c">2</text>
+<circle cx="870" cy="196" r="12" fill="#12324d"/><text x="870" y="201" text-anchor="middle" class="c">9</text>
 <circle cx="620" cy="262" r="12" fill="#12324d"/><text x="620" y="267" text-anchor="middle" class="c">3</text>
 <circle cx="135" cy="420" r="12" fill="#12324d"/><text x="135" y="425" text-anchor="middle" class="c">4</text>
 <circle cx="40" cy="245" r="12" fill="#12324d"/><text x="40" y="250" text-anchor="middle" class="c">5</text>
 <circle cx="40" cy="335" r="12" fill="#12324d"/><text x="40" y="340" text-anchor="middle" class="c">6</text>
-<circle cx="147" cy="515" r="12" fill="#12324d"/><text x="147" y="520" text-anchor="middle" class="c">7</text>
-<circle cx="680" cy="425" r="12" fill="#12324d"/><text x="680" y="430" text-anchor="middle" class="c">8</text>
+<circle cx="147" cy="520" r="12" fill="#12324d"/><text x="147" y="525" text-anchor="middle" class="c">7</text>
+<circle cx="668" cy="435" r="12" fill="#12324d"/><text x="668" y="440" text-anchor="middle" class="c">8</text>
 <rect x="20" y="660" width="1060" height="125" rx="8" fill="#f6f8fa" stroke="#c9d3dd" stroke-width="1"/>
 <circle cx="40" cy="680" r="12" fill="#12324d"/><text x="40" y="685" text-anchor="middle" class="c">1</text>
 <text x="60" y="684" class="lg" text-anchor="start">GRE + IPsec 터널(ESP AES 256, SHA)로 인터넷 구간 암호화</text>
