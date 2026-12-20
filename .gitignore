@@ -5,3 +5,16 @@
 # 수업에서 받은 컨테이너 이미지와 OVA는 용량이 커서 저장소에 올리지 않는다
 configs/linux-fw/*.tar
 configs/linux-fw/*.ova
+
+# 수업에서 제공받은 실습 파일(원 저작물)은 저장소에 올리지 않는다
+configs/linux-fw/compose.yaml
+configs/linux-fw/fw-rules.sh
+configs/linux-fw/SHA256SUMS.txt
+configs/linux-fw/*.sha256
+
+# 가상머신 이미지(저장소 밖 ~/VMs/SafeCore에 두지만, 실수로 들어와도 올라가지 않게 한다)
+*.vmdk
+*.qcow2
+*.utm
+*.ovf
+*.vdi
