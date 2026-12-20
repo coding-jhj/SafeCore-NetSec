@@ -5,3 +5,5 @@
 | 노트 | 요구사항 |
 |------|----------|
 | [BGP 운영 보안과 출발지 검증 (RFC 7454, RFC 6811)](BGP_출발지_검증.md) | R16.8, R4.0 |
+| [DHCP 스누핑과 동적 ARP 검사 (DAI)](DHCP_스누핑과_동적_ARP_검사.md) | R2.0, R2.3 |
+| [트렁크 협상(DTP)과 native VLAN](트렁크_협상_DTP와_native_VLAN.md) | R2.7 |
