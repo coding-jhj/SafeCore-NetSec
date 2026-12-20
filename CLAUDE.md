@@ -42,7 +42,7 @@ Personal portfolio project (Cisco Packet Tracer). User-facing restart steps (Kor
 
 ## 4. Current state (day 11 finished 2026-12-19 and fast-forwarded into main, pushed; day 12 runs on branch `mgmt`, created from main)
 
-- HANDOFF 2026-12-20 (read first): resume from `작업_이어하기_가이드.md` section 4-7 (study-doc fact verification status and next steps). Only branch `main` exists. The instructor's day-14 plan outranks everything.
+- HANDOFF 2026-12-20 (read first): resume from `작업_이어하기_가이드.md` section 4-7 (study-doc fact verification status and next steps). Only branch `main` exists. The instructor's day-14 plan outranks everything. Study-doc fact verification (4-7) is finished for days 2-11 and the VM preparation record `08_심화실습/방화벽_OVA_맥_에뮬레이션_준비.md` is written (2026-12-20). Day-14 plan is Windows-based but the user practices on the MacBook with UTM and is new to UTM: work like Packet Tracer, one step at a time, tell the user where to click and what to enter, the user operates the GUI, never guess UTM settings (read UTM docs first), never guess VM credentials. OVAs stay outside the repo.
 
 - Device settings of days 8-10 (HQ DHCP pools, HSRP, snooping, PAT, ACL numbers, log setup) are in `03_설계도/네트워크_설계서.md` sections 7-10. Day 10 is finished; the log leftovers (NTP, link up/down test, 5 other switches, topology recapture) are optional.
 - `.pkt` PROTECTION: git tag `safe-day12-wip` (commit 861fb6d, hash fda4ea3f1b03) is the restore point for day-12 WIP; section 4-6 of `작업_이어하기_가이드.md` holds the backup, version check, per-step commit and restore rules. Never run bulk revert commands; restore only the single file and only after the user confirms.
