@@ -38,16 +38,16 @@
 <text x="658" y="178" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="201" font-size="15" fill="#1b2a3a">D8 침해사고 대응</text>
 <rect x="400" y="187" width="50" height="14" fill="#e0a030"/>
-<rect x="450" y="187" width="150" height="14" fill="#dfe6ed"/>
-<text x="608" y="199" font-size="14" fill="#44617d">4개</text>
+<rect x="450" y="187" width="200" height="14" fill="#dfe6ed"/>
+<text x="658" y="199" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="222" font-size="15" fill="#1b2a3a">D9 위협 모델링과 거버넌스</text>
 <rect x="400" y="208" width="250" height="14" fill="#e0a030"/>
-<rect x="650" y="208" width="150" height="14" fill="#dfe6ed"/>
-<text x="808" y="220" font-size="14" fill="#44617d">8개</text>
+<rect x="650" y="208" width="250" height="14" fill="#dfe6ed"/>
+<text x="908" y="220" font-size="14" fill="#44617d">10개</text>
 <text x="24" y="243" font-size="15" fill="#1b2a3a">D10 검증</text>
 <rect x="400" y="229" width="100" height="14" fill="#e0a030"/>
-<rect x="500" y="229" width="100" height="14" fill="#dfe6ed"/>
-<text x="608" y="241" font-size="14" fill="#44617d">4개</text>
+<rect x="500" y="229" width="150" height="14" fill="#dfe6ed"/>
+<text x="658" y="241" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="264" font-size="15" fill="#1b2a3a">D11 범위 밖 영역</text>
 <rect x="400" y="250" width="250" height="14" fill="#dfe6ed"/>
 <text x="658" y="262" font-size="14" fill="#44617d">5개</text>
