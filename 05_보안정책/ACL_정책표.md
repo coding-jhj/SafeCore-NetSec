@@ -29,7 +29,7 @@
 | 120 QA-IN | SC-HQ-R1 Gi0/0/1, SC-HQ-DSW1 Vlan20 | in | QA에서 연구개발, 경영지원 |
 | 130 TS-IN | SC-HQ-R1 Vlan30, SC-HQ-DSW1 Vlan30 | in | 기술지원(본사)에서 연구개발, 경영지원 |
 | 160 BR-IN | SC-BR-R1 Gi0/0 | in | 기술지원(지사)에서 연구개발, 경영지원 |
-| 101 RND-IN | SC-HQ-R1 Gi0/0/0 | in | 연구개발에서 허용 목록 밖 사내 주소 |
+| 101 RND-IN | SC-HQ-R1 Gi0/0/0 | in | 연구개발에서 허용 목록 밖 사내 주소 (연구개발 스위치의 syslog, NTP는 Log-Server로 허용) |
 | 150 BW-IN | SC-HQ-R1 Se0/2/1 | in | 블루워치에서 EIGRP, 파일 서버 밖 모든 것 |
 | MGMT-ONLY (이름 있는 표준 ACL, `access-class`) | 장비 9대 line vty | in | 관리자 PC 밖 모든 접속 |
 
