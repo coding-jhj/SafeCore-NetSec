@@ -15,8 +15,8 @@
 <text x="808" y="73" font-size="14" fill="#44617d">8개</text>
 <text x="24" y="96" font-size="15" fill="#1b2a3a">D3 장비 관리 보안</text>
 <rect x="400" y="82" width="50" height="14" fill="#1f9d63"/>
-<rect x="450" y="82" width="100" height="14" fill="#e0a030"/>
-<rect x="550" y="82" width="350" height="14" fill="#dfe6ed"/>
+<rect x="450" y="82" width="200" height="14" fill="#e0a030"/>
+<rect x="650" y="82" width="250" height="14" fill="#dfe6ed"/>
 <text x="908" y="94" font-size="14" fill="#44617d">10개</text>
 <text x="24" y="117" font-size="15" fill="#1b2a3a">D4 라우팅 보안</text>
 <rect x="400" y="103" width="50" height="14" fill="#1f9d63"/>
@@ -37,8 +37,9 @@
 <rect x="500" y="166" width="150" height="14" fill="#dfe6ed"/>
 <text x="658" y="178" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="201" font-size="15" fill="#1b2a3a">D8 침해사고 대응</text>
-<rect x="400" y="187" width="50" height="14" fill="#e0a030"/>
-<rect x="450" y="187" width="200" height="14" fill="#dfe6ed"/>
+<rect x="400" y="187" width="50" height="14" fill="#1f9d63"/>
+<rect x="450" y="187" width="100" height="14" fill="#e0a030"/>
+<rect x="550" y="187" width="100" height="14" fill="#dfe6ed"/>
 <text x="658" y="199" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="222" font-size="15" fill="#1b2a3a">D9 위협 모델링과 거버넌스</text>
 <rect x="400" y="208" width="250" height="14" fill="#e0a030"/>
@@ -49,7 +50,8 @@
 <rect x="500" y="229" width="150" height="14" fill="#dfe6ed"/>
 <text x="658" y="241" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="264" font-size="15" fill="#1b2a3a">D11 범위 밖 영역</text>
-<rect x="400" y="250" width="250" height="14" fill="#dfe6ed"/>
+<rect x="400" y="250" width="50" height="14" fill="#e0a030"/>
+<rect x="450" y="250" width="200" height="14" fill="#dfe6ed"/>
 <text x="658" y="262" font-size="14" fill="#44617d">5개</text>
 <text x="24" y="285" font-size="15" fill="#1b2a3a">D12 프로토콜과 패킷 분석</text>
 <rect x="400" y="271" width="50" height="14" fill="#e0a030"/>
@@ -57,15 +59,16 @@
 <text x="908" y="283" font-size="14" fill="#44617d">10개</text>
 <text x="24" y="306" font-size="15" fill="#1b2a3a">D13 방화벽과 접근 통제</text>
 <rect x="400" y="292" width="250" height="14" fill="#1f9d63"/>
-<rect x="650" y="292" width="100" height="14" fill="#e0a030"/>
-<rect x="750" y="292" width="150" height="14" fill="#dfe6ed"/>
+<rect x="650" y="292" width="150" height="14" fill="#e0a030"/>
+<rect x="800" y="292" width="100" height="14" fill="#dfe6ed"/>
 <text x="908" y="304" font-size="14" fill="#44617d">10개</text>
 <text x="24" y="327" font-size="15" fill="#1b2a3a">D14 침입 탐지와 방지</text>
-<rect x="400" y="313" width="300" height="14" fill="#dfe6ed"/>
+<rect x="400" y="313" width="50" height="14" fill="#1f9d63"/>
+<rect x="450" y="313" width="250" height="14" fill="#dfe6ed"/>
 <text x="708" y="325" font-size="14" fill="#44617d">6개</text>
 <text x="24" y="348" font-size="15" fill="#1b2a3a">D15 공격 기법 이해</text>
-<rect x="400" y="334" width="50" height="14" fill="#e0a030"/>
-<rect x="450" y="334" width="400" height="14" fill="#dfe6ed"/>
+<rect x="400" y="334" width="100" height="14" fill="#e0a030"/>
+<rect x="500" y="334" width="350" height="14" fill="#dfe6ed"/>
 <text x="858" y="346" font-size="14" fill="#44617d">9개</text>
 <text x="24" y="369" font-size="15" fill="#1b2a3a">D16 2계층과 3계층 인프라 보안</text>
 <rect x="400" y="355" width="50" height="14" fill="#e0a030"/>
@@ -86,8 +89,9 @@
 <rect x="450" y="439" width="450" height="14" fill="#dfe6ed"/>
 <text x="908" y="451" font-size="14" fill="#44617d">10개</text>
 <text x="24" y="474" font-size="15" fill="#1b2a3a">D21 침해사고 대응, 포렌식, 위협 인텔리전스</text>
-<rect x="400" y="460" width="50" height="14" fill="#1f9d63"/>
-<rect x="450" y="460" width="300" height="14" fill="#dfe6ed"/>
+<rect x="400" y="460" width="100" height="14" fill="#1f9d63"/>
+<rect x="500" y="460" width="50" height="14" fill="#e0a030"/>
+<rect x="550" y="460" width="200" height="14" fill="#dfe6ed"/>
 <text x="758" y="472" font-size="14" fill="#44617d">7개</text>
 <text x="24" y="495" font-size="15" fill="#1b2a3a">D22 클라우드, 가상화, 컨테이너</text>
 <rect x="400" y="481" width="50" height="14" fill="#1f9d63"/>
@@ -104,8 +108,8 @@
 <rect x="400" y="544" width="350" height="14" fill="#dfe6ed"/>
 <text x="758" y="556" font-size="14" fill="#44617d">7개</text>
 <text x="24" y="579" font-size="15" fill="#1b2a3a">D26 거버넌스, 위험, 규정, 자격 대조</text>
-<rect x="400" y="565" width="50" height="14" fill="#e0a030"/>
-<rect x="450" y="565" width="300" height="14" fill="#dfe6ed"/>
+<rect x="400" y="565" width="100" height="14" fill="#e0a030"/>
+<rect x="500" y="565" width="250" height="14" fill="#dfe6ed"/>
 <text x="758" y="577" font-size="14" fill="#44617d">7개</text>
 <text x="24" y="600" font-size="15" fill="#1b2a3a">D27 웹, 이메일, 애플리케이션</text>
 <rect x="400" y="586" width="100" height="14" fill="#e0a030"/>
