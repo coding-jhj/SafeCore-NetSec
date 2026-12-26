@@ -46,6 +46,8 @@ Personal portfolio project (Cisco Packet Tracer). User-facing restart steps (Kor
   - Day plans stay as a record in the order learned. On top: title, one-line subtitle, author `coding-jhj`, work period, branch, revision log (dates from git), short summary (done, result, remaining). Do not add practice just to fill a template.
   - The five columns (built, verified, attack, blocked, detected) live only in `04_학습문서/검증_요약.md`; unfilled cells say 하지 않음 or 해당 없음.
   - Real target-company names do not go into the public repo (recommendation, not yet confirmed by the user).
+  - Project report (class format, 2026-12-26): one file for the whole project that summarizes and links, not a template for every doc. Order: title, 0 overview (with AI-use scope), contents, summary, work design, network design, security policy, results (good, lacking, improvement plan ranked by priority with reason and date), 8 retrospective (from the user's own answers, never invented). State failures and undone items honestly. AI is Claude only; list the cases where the user corrected it.
+  - Doc order: day 2 plan, other day plans, the detection column in `검증_요약.md`, then the report.
 - When the user points out one problem (a table, a line break), check the whole doc for the same kind of problem before reporting, and say what was and was not checked.
 - Docs never use plain style (반말, "-한다/-했다"): sentences end in 합니다체; table cells and list items may be noun phrases (user, 2026-12-26). Convert each older doc when it is reviewed.
 - When the user settles a rule, write it into this file in the same turn.
