@@ -20,6 +20,8 @@ x86_64용 VirtualBox OVA 4개(pfSense 1대, Rocky Linux 3대)를 arm64 맥에서
 | 이미지 | `pfsense292-demo-14.ova`, `rocky99-remote-14.ova`, `rocky99-inner-14.ova`, `rocky99-fwdemo-13.ova` (수업 제공, SHA-256 파일과 대조해 4개 모두 OK) |
 | 네트워크 | 호스트 안의 unix 소켓 2개로만 연결, 외부 주소로 나가지 않음. inner에만 사용자 모드 NIC 1개를 더 붙여 `127.0.0.1:2214`를 게스트 22번으로 전달 |
 
+OVF 주석(압축을 풀어 읽은 값): pfSense는 WAN em0 `pfs-wan-14` 10.14.14.10/24와 LAN em1 `pfs-lan-14` 192.168.10.193/26, remote Rocky는 OpenVPN 클라이언트이며 10.14.14.20/24, inner Rocky는 `pfs-lan-14` 192.168.10.200/26(+.201)과 호스트 전용 192.168.56.14/24입니다. 카드는 e1000(82540EM)이고 CPU와 메모리는 pfSense 2개와 2048MB, remote 1개와 1024MB, inner 2개와 2048MB입니다.
+
 OVF 메타데이터(압축을 풀어 읽은 값): 4개 모두 VirtualBox 내보내기이고 디스크는 AHCI입니다. pfSense는 `FreeBSD_64`, Rocky들은 `RedHat_64`입니다. Rocky 설명란에 사용자 이름 `student`가 적혀 있으나 비밀번호는 알 수 없고 추측하지 않았습니다.
 
 ## 3. 방법
