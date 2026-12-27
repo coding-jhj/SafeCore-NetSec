@@ -14,9 +14,9 @@
 <rect x="600" y="61" width="200" height="14" fill="#dfe6ed"/>
 <text x="808" y="73" font-size="14" fill="#44617d">8개</text>
 <text x="24" y="96" font-size="15" fill="#1b2a3a">D3 장비 관리 보안</text>
-<rect x="400" y="82" width="50" height="14" fill="#1f9d63"/>
-<rect x="450" y="82" width="200" height="14" fill="#e0a030"/>
-<rect x="650" y="82" width="250" height="14" fill="#dfe6ed"/>
+<rect x="400" y="82" width="200" height="14" fill="#1f9d63"/>
+<rect x="600" y="82" width="100" height="14" fill="#e0a030"/>
+<rect x="700" y="82" width="200" height="14" fill="#dfe6ed"/>
 <text x="908" y="94" font-size="14" fill="#44617d">10개</text>
 <text x="24" y="117" font-size="15" fill="#1b2a3a">D4 라우팅 보안</text>
 <rect x="400" y="103" width="50" height="14" fill="#1f9d63"/>
