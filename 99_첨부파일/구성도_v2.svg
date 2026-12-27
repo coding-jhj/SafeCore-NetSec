@@ -144,7 +144,7 @@
 <circle cx="40" cy="746" r="12" fill="#12324d"/><text x="40" y="751" text-anchor="middle" class="c">4</text>
 <text x="60" y="750" class="lg" text-anchor="start">출발지 인바운드 ACL로 부서 간 접근 제한</text>
 <circle cx="40" cy="768" r="12" fill="#12324d"/><text x="40" y="773" text-anchor="middle" class="c">5</text>
-<text x="60" y="772" class="lg" text-anchor="start">vty access-class로 관리자 PC만 장비 접속</text>
+<text x="60" y="772" class="lg" text-anchor="start">관리 VLAN 100, vty access-class로 관리자 PC만 접속</text>
 <circle cx="570" cy="680" r="12" fill="#12324d"/><text x="570" y="685" text-anchor="middle" class="c">6</text>
 <text x="590" y="684" class="lg" text-anchor="start">DHCP 스누핑으로 가짜 DHCP 서버 차단</text>
 <circle cx="570" cy="702" r="12" fill="#12324d"/><text x="570" y="707" text-anchor="middle" class="c">7</text>
