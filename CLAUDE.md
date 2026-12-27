@@ -20,6 +20,7 @@ Personal portfolio project (Cisco Packet Tracer). User-facing restart steps (Kor
 - Never abbreviate per-device blocks ("위와 동일" forbidden). When something failed, re-issue the whole block for that step.
 - Strategy/scope questions: propose a recommendation with reasons; do not bounce the question back.
 - Do not over-shorten chat replies (user, 2026-12-26): explain reasons and flow; still few tables and options, one question at a time.
+- Working model (user, 2026-12-27; season 1 wrap-up, season 2 and later): Claude first does everything it can do itself (build, verify, document) and asks for permission when needed; study docs must let the user reproduce each item later at their own pace (commands, expected result, how to check a failure). Merge and push still need confirmation.
 - Required items (user, 2026-12-26): Claude does everything it can operate itself; the user does the deeper work by hand afterwards, on topics they choose (not limited to the class). Never write the reason for this split in any doc.
 - Document length (user, 2026-12-26): study notes the user reads alone may be detailed; portfolio docs read by HR and recruiters are cut to the core, revised, with needless sentences removed.
 - README (user, 2026-12-26): it is the first document read. Fix wrong or stale status text at the end of every batch; replace the topology SVG with a Packet Tracer capture at the end of the day 12 batch; simplify the AI-looking SVG cards in the season 1 wrap-up. At the end of each batch, list the user requests against what was done.
